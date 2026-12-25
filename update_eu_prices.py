@@ -175,8 +175,7 @@ def try_extract_weekly_rows(wb, url: str):
                 val = sheet.cell(r_idx, c_idx).value
                 if not isinstance(val, str):
                     continue
-                low = val.lower().replace("
-", " ")
+                low = val.lower().replace("\n", " ")
                 if ("euro-super" in low or "euro super" in low or "super 95" in low or "euro95" in low) and cur_e5 is None:
                     cur_e5 = c_idx
                 elif ("automotive gas oil" in low or ("gas oil" in low and "heating" not in low) or "diesel" in low) and cur_diesel is None:
