@@ -1,0 +1,222 @@
+{
+  "updated": "21.09.2026",
+  "source": "EU Weekly Oil Bulletin (Europäische Kommission)",
+  "countries": [
+    {
+      "code": "DE",
+      "flag": "🇩🇪",
+      "name": "Deutschland",
+      "e5": 1.904,
+      "diesel": 2.078,
+      "live": "de"
+    },
+    {
+      "code": "AT",
+      "flag": "🇦🇹",
+      "name": "Österreich",
+      "e5": 1.636,
+      "diesel": 1.893,
+      "live": "at"
+    },
+    {
+      "code": "FR",
+      "flag": "🇫🇷",
+      "name": "Frankreich",
+      "e5": 1.934,
+      "diesel": 1.892,
+      "live": "fr"
+    },
+    {
+      "code": "ES",
+      "flag": "🇪🇸",
+      "name": "Spanien",
+      "e5": 1.428,
+      "diesel": 1.606,
+      "live": "es"
+    },
+    {
+      "code": "CZ",
+      "flag": "🇨🇿",
+      "name": "Tschechien",
+      "e5": 1.527,
+      "diesel": 1.593,
+      "live": "cz"
+    },
+    {
+      "code": "BE",
+      "flag": "🇧🇪",
+      "name": "Belgien",
+      "e5": 1.692,
+      "diesel": 1.981,
+      "live": null
+    },
+    {
+      "code": "BG",
+      "flag": "🇧🇬",
+      "name": "Bulgarien",
+      "e5": 1.404,
+      "diesel": 1.668,
+      "live": null
+    },
+    {
+      "code": "DK",
+      "flag": "🇩🇰",
+      "name": "Dänemark",
+      "e5": 2.056,
+      "diesel": 1.92,
+      "live": null
+    },
+    {
+      "code": "EE",
+      "flag": "🇪🇪",
+      "name": "Estland",
+      "e5": 1.633,
+      "diesel": 1.822,
+      "live": null
+    },
+    {
+      "code": "FI",
+      "flag": "🇫🇮",
+      "name": "Finnland",
+      "e5": 2.073,
+      "diesel": 2.447,
+      "live": null
+    },
+    {
+      "code": "GR",
+      "flag": "🇬🇷",
+      "name": "Griechenland",
+      "e5": 1.882,
+      "diesel": 1.798,
+      "live": null
+    },
+    {
+      "code": "IE",
+      "flag": "🇮🇪",
+      "name": "Irland",
+      "e5": 1.689,
+      "diesel": 1.867,
+      "live": null
+    },
+    {
+      "code": "IT",
+      "flag": "🇮🇹",
+      "name": "Italien",
+      "e5": 1.868,
+      "diesel": 2.132,
+      "live": null
+    },
+    {
+      "code": "HR",
+      "flag": "🇭🇷",
+      "name": "Kroatien",
+      "e5": 1.615,
+      "diesel": 1.825,
+      "live": null
+    },
+    {
+      "code": "LV",
+      "flag": "🇱🇻",
+      "name": "Lettland",
+      "e5": 1.644,
+      "diesel": 1.824,
+      "live": null
+    },
+    {
+      "code": "LT",
+      "flag": "🇱🇹",
+      "name": "Litauen",
+      "e5": 1.65,
+      "diesel": 2.037,
+      "live": null
+    },
+    {
+      "code": "LU",
+      "flag": "🇱🇺",
+      "name": "Luxemburg",
+      "e5": 1.558,
+      "diesel": 1.745,
+      "live": null
+    },
+    {
+      "code": "MT",
+      "flag": "🇲🇹",
+      "name": "Malta",
+      "e5": 1.34,
+      "diesel": 1.21,
+      "live": null
+    },
+    {
+      "code": "NL",
+      "flag": "🇳🇱",
+      "name": "Niederlande",
+      "e5": 2.088,
+      "diesel": 2.049,
+      "live": null
+    },
+    {
+      "code": "PL",
+      "flag": "🇵🇱",
+      "name": "Polen",
+      "e5": 1.311,
+      "diesel": 1.516,
+      "live": null
+    },
+    {
+      "code": "PT",
+      "flag": "🇵🇹",
+      "name": "Portugal",
+      "e5": 1.832,
+      "diesel": 1.906,
+      "live": null
+    },
+    {
+      "code": "RO",
+      "flag": "🇷🇴",
+      "name": "Rumänien",
+      "e5": 1.672,
+      "diesel": 1.9,
+      "live": null
+    },
+    {
+      "code": "SE",
+      "flag": "🇸🇪",
+      "name": "Schweden",
+      "e5": 1.622,
+      "diesel": 1.998,
+      "live": null
+    },
+    {
+      "code": "SK",
+      "flag": "🇸🇰",
+      "name": "Slowakei",
+      "e5": 1.543,
+      "diesel": 1.718,
+      "live": null
+    },
+    {
+      "code": "SI",
+      "flag": "🇸🇮",
+      "name": "Slowenien",
+      "e5": 1.465,
+      "diesel": 1.683,
+      "live": null
+    },
+    {
+      "code": "HU",
+      "flag": "🇭🇺",
+      "name": "Ungarn",
+      "e5": 1.574,
+      "diesel": 1.791,
+      "live": null
+    },
+    {
+      "code": "CY",
+      "flag": "🇨🇾",
+      "name": "Zypern",
+      "e5": 1.459,
+      "diesel": 1.818,
+      "live": null
+    }
+  ]
+}
