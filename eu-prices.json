@@ -6,48 +6,48 @@
       "code": "DE",
       "flag": "🇩🇪",
       "name": "Deutschland",
-      "e5": 1.904,
-      "diesel": 2.078,
+      "e5": 1.919,
+      "diesel": 2.086,
       "live": "de"
     },
     {
       "code": "AT",
       "flag": "🇦🇹",
       "name": "Österreich",
-      "e5": 1.636,
-      "diesel": 1.893,
+      "e5": 1.653,
+      "diesel": 1.911,
       "live": "at"
     },
     {
       "code": "FR",
       "flag": "🇫🇷",
       "name": "Frankreich",
-      "e5": 1.934,
-      "diesel": 1.892,
+      "e5": 1.944,
+      "diesel": 1.909,
       "live": "fr"
     },
     {
       "code": "ES",
       "flag": "🇪🇸",
       "name": "Spanien",
-      "e5": 1.428,
-      "diesel": 1.606,
+      "e5": 1.429,
+      "diesel": 1.596,
       "live": "es"
     },
     {
       "code": "CZ",
       "flag": "🇨🇿",
       "name": "Tschechien",
-      "e5": 1.527,
-      "diesel": 1.593,
+      "e5": 1.536,
+      "diesel": 1.604,
       "live": "cz"
     },
     {
       "code": "BE",
       "flag": "🇧🇪",
       "name": "Belgien",
-      "e5": 1.692,
-      "diesel": 1.981,
+      "e5": 1.664,
+      "diesel": 1.978,
       "live": null
     },
     {
@@ -62,7 +62,7 @@
       "code": "DK",
       "flag": "🇩🇰",
       "name": "Dänemark",
-      "e5": 2.056,
+      "e5": 2.043,
       "diesel": 1.92,
       "live": null
     },
@@ -70,71 +70,71 @@
       "code": "EE",
       "flag": "🇪🇪",
       "name": "Estland",
-      "e5": 1.633,
-      "diesel": 1.822,
+      "e5": 1.638,
+      "diesel": 1.83,
       "live": null
     },
     {
       "code": "FI",
       "flag": "🇫🇮",
       "name": "Finnland",
-      "e5": 2.073,
-      "diesel": 2.447,
+      "e5": 2.083,
+      "diesel": 2.424,
       "live": null
     },
     {
       "code": "GR",
       "flag": "🇬🇷",
       "name": "Griechenland",
-      "e5": 1.882,
-      "diesel": 1.798,
+      "e5": 1.894,
+      "diesel": 1.795,
       "live": null
     },
     {
       "code": "IE",
       "flag": "🇮🇪",
       "name": "Irland",
-      "e5": 1.689,
-      "diesel": 1.867,
+      "e5": 1.673,
+      "diesel": 1.838,
       "live": null
     },
     {
       "code": "IT",
       "flag": "🇮🇹",
       "name": "Italien",
-      "e5": 1.868,
-      "diesel": 2.132,
+      "e5": 1.86,
+      "diesel": 2.119,
       "live": null
     },
     {
       "code": "HR",
       "flag": "🇭🇷",
       "name": "Kroatien",
-      "e5": 1.615,
-      "diesel": 1.825,
+      "e5": 1.607,
+      "diesel": 1.795,
       "live": null
     },
     {
       "code": "LV",
       "flag": "🇱🇻",
       "name": "Lettland",
-      "e5": 1.644,
-      "diesel": 1.824,
+      "e5": 1.65,
+      "diesel": 1.834,
       "live": null
     },
     {
       "code": "LT",
       "flag": "🇱🇹",
       "name": "Litauen",
-      "e5": 1.65,
-      "diesel": 2.037,
+      "e5": 1.635,
+      "diesel": 2.026,
       "live": null
     },
     {
       "code": "LU",
       "flag": "🇱🇺",
       "name": "Luxemburg",
-      "e5": 1.558,
+      "e5": 1.583,
       "diesel": 1.745,
       "live": null
     },
@@ -150,24 +150,24 @@
       "code": "NL",
       "flag": "🇳🇱",
       "name": "Niederlande",
-      "e5": 2.088,
-      "diesel": 2.049,
+      "e5": 2.092,
+      "diesel": 2.045,
       "live": null
     },
     {
       "code": "PL",
       "flag": "🇵🇱",
       "name": "Polen",
-      "e5": 1.311,
-      "diesel": 1.516,
+      "e5": 1.306,
+      "diesel": 1.527,
       "live": null
     },
     {
       "code": "PT",
       "flag": "🇵🇹",
       "name": "Portugal",
-      "e5": 1.832,
-      "diesel": 1.906,
+      "e5": 1.843,
+      "diesel": 1.92,
       "live": null
     },
     {
@@ -175,15 +175,15 @@
       "flag": "🇷🇴",
       "name": "Rumänien",
       "e5": 1.672,
-      "diesel": 1.9,
+      "diesel": 1.889,
       "live": null
     },
     {
       "code": "SE",
       "flag": "🇸🇪",
       "name": "Schweden",
-      "e5": 1.622,
-      "diesel": 1.998,
+      "e5": 1.621,
+      "diesel": 2.002,
       "live": null
     },
     {
@@ -191,31 +191,31 @@
       "flag": "🇸🇰",
       "name": "Slowakei",
       "e5": 1.543,
-      "diesel": 1.718,
+      "diesel": 1.717,
       "live": null
     },
     {
       "code": "SI",
       "flag": "🇸🇮",
       "name": "Slowenien",
-      "e5": 1.465,
-      "diesel": 1.683,
+      "e5": 1.546,
+      "diesel": 1.695,
       "live": null
     },
     {
       "code": "HU",
       "flag": "🇭🇺",
       "name": "Ungarn",
-      "e5": 1.574,
-      "diesel": 1.791,
+      "e5": 1.572,
+      "diesel": 1.789,
       "live": null
     },
     {
       "code": "CY",
       "flag": "🇨🇾",
       "name": "Zypern",
-      "e5": 1.459,
-      "diesel": 1.818,
+      "e5": 1.455,
+      "diesel": 1.777,
       "live": null
     }
   ]
